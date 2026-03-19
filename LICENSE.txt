@@ -1,0 +1,35 @@
+
+Aviso importante:
+Este repositorio deriva parcialmente del proyecto oficial de Meta "Unity-PassthroughCameraApiSamples" y mantiene la referencia a la licencia original aplicable al material heredado.
+
+La siguiente información tiene carácter exclusivamente informativo y no sustituye el texto legal original. En caso de duda, interpretación o discrepancia, prevalece siempre la versión original de la licencia y sus términos oficiales.
+
+Resumen informativo:
+- Copyright (c) Meta Platforms, Inc. and affiliates.
+- Todos los derechos reservados.
+- El software y el material asociado están sujetos a la Oculus SDK License Agreement.
+- No se permite el uso de dicho material salvo en cumplimiento de la licencia correspondiente.
+- La licencia oficial puede consultarse en:
+  https://developer.oculus.com/licenses/oculussdk/
+
+Este repositorio puede incluir además desarrollo propio, documentación y adaptaciones específicas para un proyecto académico. La inclusión de dichos elementos no elimina ni sustituye las condiciones aplicables al material original heredado del proyecto base.
+
+[ORIGINAL LICENSE TEXT]
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+All rights reserved.
+
+Licensed under the Oculus SDK License Agreement (the "License");
+you may not use the Oculus SDK except in compliance with the License,
+which is provided at the time of installation or download, or which
+otherwise accompanies this software in either electronic or hard copy form.
+
+You may obtain a copy of the License at
+
+https://developer.oculus.com/licenses/oculussdk/
+
+Unless required by applicable law or agreed to in writing, the Oculus SDK
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.

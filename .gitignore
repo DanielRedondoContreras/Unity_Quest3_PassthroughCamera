@@ -1,0 +1,31 @@
+# Unity generated
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+
+# Builds
+Build/
+Builds/
+*.apk
+*.aab
+*.zip
+
+# IDE / Visual Studio
+.vs/
+.vsconfig
+*.csproj
+*.sln
+
+# Temporary / local
+/.utmp
+buildInfo.txt
+
+# Unity runtime/generated extras
+RuntimeActionBindings.json
+RuntimeActionBindings.json.meta
+PerformanceTestRun*.*
+
+# Code coverage settings
+ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json
